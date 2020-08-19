@@ -1,0 +1,7 @@
+![Parabeac Visual Generation Service Animation](https://kindling-sketch.s3.amazonaws.com/parabeac-visual-generation-service.gif)
+
+These are mostly built by a one to one relationship from the Paraebac Design Language into Parabeac Intermediate Nodes. For example, a rectangle in the design language will simply convert to an `InheritedContainer`.
+
+However, logic can be placed in the design language to visual interpretation. As we have better understandings from the Design Language, we can improve our initial interpretation from the visual service. We also have created the ability to override the interpretation by looking for semantics. Semantics can change the visual interpretation node into a Parabeac Egg (Plugin) which has its own set of rules, implementation & generation.
+
+For example, if we wanted a container with the naming semantic `flatbutton`, you could write an Egg that changes the interpretation of an `InheritedContainer` to a FlatButton. All the developer has to do, is define the Egg, its generator, place it in the plugins folder, and place a semantic in its attribute, Parabeac will do the rest. Once a design file is being processed, Parabeac Core will replace UI elements that contain the predefined semantic with its corresponding Egg.

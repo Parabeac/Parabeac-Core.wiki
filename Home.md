@@ -1,1 +1,15 @@
-Welcome to the Parabeac-Core wiki!
+Welcome to the parabeac_core wiki!
+
+This is a repository to help convert design files into Flutter code. We open-sourced because we believe that the quality of Parabeac code should be defined not by us, but instead by the real-time consensus of the global developer community, check out our [Manifesto](https://github.com/Parabeac/Parabeac-Core/blob/master/MANIFESTO.md). 
+
+Below are a couple of links on getting started with Parabeac
+* [What is Parabeac Core](https://github.com/Parabeac/parabeac-core/wiki/What-is-Parabeac-Core)
+* [Filing issues](https://github.com/Parabeac/parabeac-core/wiki/Filing-Issues)
+* [Running parabeac_core locally](https://github.com/Parabeac/parabeac-core/wiki/Running-Parabeac-Core-locally)
+* [Understanding the code export](https://github.com/Parabeac/parabeac-core/wiki/Understanding-the-code-export)
+
+If you want to contribute to Parabeac, Welcome! Below are some links to help get started.
+* [Contributing](https://github.com/Parabeac/parabeac-core/wiki/Contributing)
+* [Community/Talking to us](https://github.com/Parabeac/parabeac-core/wiki/Community-(Talk-to-Parabeac))
+
+If you want to create eggs (plugins) checkout the [parabeac-egg-template repo](https://github.com/Parabeac/parabeac-egg-template).

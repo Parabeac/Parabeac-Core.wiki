@@ -1,0 +1,4 @@
+## Talk to us!
+At Parabeac we care deeply about our ability to drive developer happiness and success and want to make sure everyone is comfortable reaching out and talking to us. We highly encourage joining our [Discord](https://discord.gg/mZTkke) Server, its where we drive the most of our contribution and growth and also where we talk about what we're doing next. You can also reach out by emailing support@parabeac.com and we'll get back to you as soon as we can. 
+
+[<img src="https://discord.com/assets/2c21aeda16de354ba5334551a883b481.png" width="50" height="50" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"/>](https://discord.gg/mZTkke) 
