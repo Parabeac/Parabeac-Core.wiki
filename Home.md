@@ -1,4 +1,3 @@
-![](https://kindling-sketch.s3.amazonaws.com/logo_bird_bbg.png)
 Welcome to the parabeac_core wiki!
 
 This is a repository to help convert design files into Flutter code. We open-sourced because we believe that the quality of Parabeac code should be defined not by us, but instead by the real-time consensus of the global developer community, check out our [Manifesto](https://github.com/Parabeac/Parabeac-Core/blob/master/MANIFESTO.md). 
