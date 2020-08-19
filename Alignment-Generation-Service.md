@@ -1,4 +1,4 @@
-![Parabeac Alignment Generation Service Animation](https://kindling-sketch.s3.amazonaws.com/parabeac-alignment-generation-service.gif)
+![Parabeac Alignment Generation Service Animation](https://kindling-sketch.s3.amazonaws.com/parabeac-alignment-generation-service2.gif)
 
 In Flutter, there are only a couple of ways to achieve alignment. We recognized the following as the most common:
 
