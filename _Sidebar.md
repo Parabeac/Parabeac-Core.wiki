@@ -10,6 +10,7 @@ This wiki is designed for individuals interested in contributing to Parabeac.
 
 ## How To Help
 * [Filing an Issue](https://github.com/Parabeac/parabeac-core/wiki/Filing-Issues)
+* [Tree Hygiene](https://github.com/Parabeac/Parabeac-Core/wiki/Tree-Hygiene)
 * [Contributing](https://github.com/Parabeac/parabeac-core/wiki/Contributing)
 
 ## How It Works
