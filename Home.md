@@ -12,7 +12,7 @@ Below are a couple of links on getting started with Parabeac
 
 If you want to contribute to Parabeac, Welcome! Below are some links to help you get going, we recommend starting with the Contributor Guide!
 * [Getting Started Contributor Guide](https://github.com/Parabeac/Parabeac-Core/wiki/Getting-Started-Contributor-Guide)
-* [Contributing](https://github.com/Parabeac/parabeac-core/wiki/Contributing)
+* [Tree Hygiene](https://github.com/Parabeac/Parabeac-Core/wiki/Tree-Hygiene)
 * [Community/Talking to us](https://github.com/Parabeac/parabeac-core/wiki/Community-(Talk-to-Parabeac))
 
 If you want to create eggs (plugins) checkout the [parabeac-egg-template repo](https://github.com/Parabeac/parabeac-egg-template).
