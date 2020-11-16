@@ -16,7 +16,7 @@ If you’re new to contributing, or just open source in general, you may have a 
 
 ## What you can do
 
-One of the biggest questions you might ask is what can I do? Well against popular belief writing code isn’t the only way you can contribute. Things like helping write documentation, helping maintain community, and even being a Parabeac Advocate in your area count as contribution. Although some of the work within Parabeac Core is very technical, but we’re happy to take on any help we can when moving the project forward. Here are some examples of things outside the realm of programming that you can do to contribute:
+One of the biggest questions you might ask is what can I do? Well against popular belief writing code isn’t the only way you can contribute. Things like helping write documentation, helping maintain community, and even being a Parabeac Advocate in your area count as contribution. Although some of the work within Parabeac Core is very technical, we’re happy to take on any help we can when moving the project forward. Here are some examples of things outside the realm of programming that you can do to contribute:
 
 * **Writing Documentation:** With a project as technical as Parabeac Core theres a need to keep our documentation up to date and accurate. From API docs(we don’t have any yet, so this would be awesome) to developer docs to designer docs all of these sources of information need to be aligned and up to date to make sure we communicate the details of Parabeac Core the best we can. 
 
