@@ -16,12 +16,13 @@ As always if there are any questions, comments, or feedback please reach out to 
   b. If it has not, verify that the work is non-trivial and then create an issue on our Github issues section, make sure to reach out to the 
      Team on Discord if this issue is pressing. You can put the tag proposal on the work you’re trying to do to help us identify and help with 
      prioritization. 
-3. Create a branch off of the `dev` branch (if the issue is non-breaking) or the stable branch (if the issue is breaking) within your fork of the repo and implement your changes. Make sure to reach out to someone with the “Team” Role on our discord to discuss your changes or ideas if you have any questions. 
-4. Submit this branch to the repo as a Pull Request. 
+3. Create a branch off of the `dev` branch (if the issue is non-breaking) or the stable branch (if the issue is breaking) within your fork of the repo and implement your changes. Make sure to reach out to someone with the “Team” Role on our discord to discuss your changes or ideas if you have any questions.
+4. Make sure the tests pass. We have a set of both integration and unit tests created to insure that changes made to the Parabeac Core Repository are stable and consistent with the rest of the project. With this in mind if you're adding new code or changing things you'll likely need to add a new test to accomodate your changes. When your asking yourself "Do I need to write a test for this" the answer will almost always be a yes.   
+5. Submit this branch to the repo as a Pull Request. 
 
-5. Undergo code review. These reviews usually take the form of comments either on the PR on GitHub or within the Parabeac Core discord. More often than not a Parabeac Team Member or Committer will respond or comment to your PR within about 48 hours. If you haven’t heard from anyone by that time feel free to poke anyone on the Parabeac Team on our Discord (But especially our CEO @SiliconIvan). 
+6. Undergo code review. These reviews usually take the form of comments either on the PR on GitHub or within the Parabeac Core discord. More often than not a Parabeac Team Member or Committer will respond or comment to your PR within about 48 hours. If you haven’t heard from anyone by that time feel free to poke anyone on the Parabeac Team on our Discord (But especially our CEO @SiliconIvan). 
 
-6. Once you have the appropriate sign offs, your final reviewer should merge your code but if they haven’t feel free to merge it in. 
+7. Once you have the appropriate sign offs, your final reviewer should merge your code but if they haven’t feel free to merge it in. 
 
 ## Branches
 
@@ -87,5 +88,5 @@ Only once these have been met and you, the reviewer, are confident in the code a
 
 Comments left by reviewers should always be with the intent of addressing something or providing constructive feedback. If there is something that could be done better but may not be pressing feel free to add “This shouldn’t block this PR but:”. This allows the author to either consider adjusting the changes or add a TODO to the changes where appropriate. 
 
-Keep in mind that only when you can verify completely that the code should you give the LGTM sign off. Make sure the code is thoroughly tested, to the best of your ability, and that you’re completely confident that everything within the changes is up to par. It's important to note that once you’ve signed off you share the responsibility of these changes with the author. If you were able to review the code and give your approval although you did not fully understand all components or dependencies for said changes you can also leave “Rubber Stamp Looks good to me” or RSLGTM on the comment. This will give additional insight if the PR needs to be reviewed again or if issues occur. 
+Keep in mind that only when you can verify completely that the code should you give the LGTM sign off. Make sure the code is thoroughly tested, as in all of the tests pass, and that you’re completely confident that everything within the changes is up to par. It's important to note that once you’ve signed off you share the responsibility of these changes with the author. If you were able to review the code and give your approval although you did not fully understand all components or dependencies for said changes you can also leave “Rubber Stamp Looks good to me” or RSLGTM on the comment. This will give additional insight if the PR needs to be reviewed again or if issues occur. 
 
