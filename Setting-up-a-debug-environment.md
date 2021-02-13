@@ -10,7 +10,7 @@ The following Visual Studio Code extensions are used for developing and debuggin
 These extensions are not mandatory to debug Parabeac-Core but are recommended if you wish to contribute to Parabeac-Core.
 * [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) - This extension makes using Git much easier. It provides tools to help visualize file changes, see commits, push to repos, inspect file history, among many other great tools, all without having to use the terminal.
 
-# Setting up the environment
+# Setting up the environment and running Parabeac-core
 The following steps assume you have already cloned the Parabeac-Core repository along with the Sketch Asset Converter (SAC) submodule. For a guide on how to do that, please click [here](https://github.com/Parabeac/Parabeac-Core).
 1. In the Parabeac-Core root directory, create a directory named `TestingSketch`. This directory will contain any Sketch files you want to store and test. This directory is in Parabeac-Core's .gitignore file, preventing accidental committing of sketch files. 
 1. ***Creating a launch.json file***
