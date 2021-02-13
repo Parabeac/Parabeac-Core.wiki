@@ -77,6 +77,7 @@ The following steps assume you have already cloned the Parabeac-Core repository 
     ```
 
 3. Running Parabeac-Core
+
     From the debug menu in Visual Studio code, you should now see a screen similar to this: 
     ![](https://user-images.githubusercontent.com/42812006/107864534-69503000-6e1a-11eb-8172-1e57ff0ca13f.png)
     
