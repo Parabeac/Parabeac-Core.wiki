@@ -51,6 +51,8 @@ The following steps assume you have already cloned the Parabeac-Core repository 
         ]
     }
     ````
+
+    > You can simply copy this configuration, place it under the `configurations` attribute in launch.json, and replace the relevant fields.
     ---
 
 
@@ -71,10 +73,12 @@ The following steps assume you have already cloned the Parabeac-Core repository 
             "-k",
             "APIKEY",
             "-o",
-            "/home/rootnt/Documents/Parabeac-Core/TestingSketch/",
+            "/path/to/TestingSketch/",
         ],
     }
     ```
+
+    > You can simply copy this configuration, place it under the `configurations` attribute in launch.json, and replace the relevant fields.
 
 3. Running Parabeac-Core
 
