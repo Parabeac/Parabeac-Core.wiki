@@ -13,6 +13,7 @@ This wiki is designed for individuals interested in contributing to Parabeac.
 * [Filing an Issue](https://github.com/Parabeac/parabeac-core/wiki/Filing-Issues)
 * [Tree Hygiene](https://github.com/Parabeac/Parabeac-Core/wiki/Tree-Hygiene)
 * [How to Create a State Management Configuration](https://github.com/Parabeac/Parabeac-Core/wiki/How-to-Create-a-State-Management-Configuration)
+* [Setting up a Debugging Environment](https://github.com/Parabeac/Parabeac-Core/wiki/Setting-up-a-debug-environment)
 ## How It Works
 ### Parabeac Interpretation Engine
 * [Parabeac Interpretation Engine Overview](https://github.com/Parabeac/parabeac-core/wiki/Parabeac-Interpretation-Engine-Overview)
