@@ -26,7 +26,7 @@ We have multiple Components that represent a user profile picture. Since we want
 
 Once the components have been renamed, they will look like this:
 
-[Symbols Page SM](https://user-images.githubusercontent.com/42812006/108613688-74263a00-73b1-11eb-95ad-2cf8cd779650.png)
+![Symbols Page SM](https://user-images.githubusercontent.com/42812006/108613688-74263a00-73b1-11eb-95ad-2cf8cd779650.png)
 
 After the Components are named, your state management configuration is ready to be run by Parabeac-Core! For brief instructions on how to change state-management and run parabeac-core, please refer to [Using State Management Configuration](https://github.com/Parabeac/Parabeac-Core/blob/stable/README.md#using-state-management-configuration)
 
