@@ -1,6 +1,6 @@
 # Getting Started Contributor Guide
 
-So first things first, Welcome to Parabeac Core! We’re glad you’re here and checking out our contributor docs. Wether you’re thinking about contributing because you like the project or because you want to get some more experience in the no code low code space we’re happy to have you. This guide is focused on getting contributors, new or experienced, introduced and familiar with the contribution structure we have so they can file an issue or make a Pull Request with confidence.
+So first things first, Welcome to Parabeac Core! We’re glad you’re here and checking out our contributor docs. Whether you’re thinking about contributing because you like the project or because you want to get some more experience in the no code low code space we’re happy to have you. This guide is focused on getting contributors, new or experienced, introduced and familiar with the contribution structure we have so they can file an issue or make a Pull Request with confidence.
 
 The Roadmap:
 * Introduction to contribution
