@@ -1,5 +1,5 @@
 ## What to do when you run into a problem
-When filing an issue please make sure to have the most up to date version of parabeac core installed. Please see our FAQ Page for some of the larger known issues. 
+When filing an issue please make sure to have the most up to date version of the stable branch of parabeac core installed.
 ## Process
 When filing an issue with Parabeac Core please follow these steps so we can resolve the problem as quickly as possible
 1. Check the Issues section of our GitHub for any issues with the tag "bug" or "breaking issue" to make sure there isn't already an issue encompassing this problem thats already filed.
