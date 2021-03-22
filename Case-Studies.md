@@ -1,0 +1,3 @@
+# Case Studies
+
+While we'd be willing to help with any type of content, Case Studies can often be some of the most time intensive projects but also some of the most valuable. We want to be sure that we can be there to help. Case studies can be a great way to help show that your shop or development team is at the cutting edge in DevOps tooling. Reach out to us on Discord and we can create a dedicated channel to the case study you are working on. 

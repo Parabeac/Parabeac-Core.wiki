@@ -1,15 +1,13 @@
 ## How to get started
 We're very happy to have any help we can get on our tool as those with the best feedback and input are usually the people using the tool. If you're looking to contribute there are a number of ways you can help:
 * Feature Development 
-* Triage
+* Bug Triaging
 * Helping others
 
 ### Feature Development
 There are a number of new features and objectives we're hoping to reach and as a contributor, your work can help take us there. Please feel free to look over the Issues section of our GitHub and find any issues with the "Feature Work" Label. These issues are things we're looking to add going forward and are depending on the community to assist with. Feel free to join our [discord](https://discord.com/invite/qUrghes) and chat with us to determine the best course of action and to help with guidance. 
 ### Triage
 As more people use and more features get implemented on Parabeac Core more issues are created. One of the best, and most straight forward, ways to help is by helping us solve bugs. Within the Issues section of our GitHub, you'll find a number of issues that have tags denoting an issue area of relevance. It may be defined by the service or more specifically the node/widget that's being affected. By stepping in and solving these issues you'll be able to speed up our development of features going forward. 
-### Helping Others
-One of the best ways to help is by not only by helping out in the code but also by helping out others that are having issues. Being a resource for support and guidance to developers that are having problems is the best way to keep the platform healthy and strong moving forward. You can do this by finding issues that have the "Help Wanted" label. Parabeac Advocates keep us going and allow us to drive the best changes we can.
 
 ## What You'll Need
 ### Required Tools:
