@@ -21,6 +21,5 @@ This wiki is designed for individuals interested in contributing to Parabeac.
 >* [Visual Generation Service](https://github.com/Parabeac/parabeac-core/wiki/Visual-Generation-Service)
 >* [Layout Generation Service](https://github.com/Parabeac/parabeac-core/wiki/Layout-Generation-Service)
 >* [Alignment Generation Service](https://github.com/Parabeac/parabeac-core/wiki/Alignment-Generation-Service)
-### Design to Parabeac Protocol (_In Progress_)
 ### Parabeac to Flutter
 * [Eggs](https://github.com/Parabeac/parabeac-core/wiki/Eggs)
