@@ -26,7 +26,7 @@ Bugs can be labeled with severity, which indicates the magnitude of how the bug 
 4. Assign Severity to the issue. See [Severities](#severities) for information on this.
 5. Add the issue to the `Bug Triage` Project.
 
-![labels](https://user-images.githubusercontent.com/42812006/112071513-8cff4800-8b35-11eb-8359-89ce048537d3.png)
+![labels](https://user-images.githubusercontent.com/42812006/112071918-62fa5580-8b36-11eb-9374-e5e5881bede9.png)
 
 
 6. Submit the issue!
