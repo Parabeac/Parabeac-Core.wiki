@@ -18,7 +18,7 @@ If you're still interested in helping Parabeac-Core, here's a panaoramic of our 
 * [Host / Attend Events](https://github.com/Parabeac/Parabeac-Core/wiki/Host-Attend-Events)
 * [Contributing Code + Documentation](https://github.com/Parabeac/Parabeac-Core/wiki/Contributing-Code.md)
   * Writing Features
-  * Bug Triaging
+  * [Bug Triaging](https://github.com/Parabeac/Parabeac-Core/wiki/Bug-Triaging)
   * Documentation
   * Writing Testing
 * [Parabeac Nest](https://parabeac.com) - If you are a user of Parabeac Nest, we have a seperate [Feature Request Board](https://parabeac.canny.io) where you can contribute suggestions for Nest.
