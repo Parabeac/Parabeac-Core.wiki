@@ -1,7 +1,8 @@
 
-# Parabeac Community
-Community Values
-
+# Parabeac Community Values
+* Be a good person
+* Be helpful
+* Be innovative
 
 # Community Channels
 You can recieve updates, interact with community members, ask for help & help others primarily through the following channels.

@@ -17,9 +17,9 @@ If you're still interested in helping Parabeac-Core, here's a panaoramic of our 
 * [Subscribe to the Community Calendar](https://calendar.google.com/calendar/u/0?cid=Y19rNWh0NmFsczE2NHVma3AxcDFlNzVoNWpzOEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 * [Host / Attend Events](https://github.com/Parabeac/Parabeac-Core/wiki/Host-Attend-Events)
 * [Contributing Code + Documentation](https://github.com/Parabeac/Parabeac-Core/wiki/Contributing-Code.md)
-  * Writing Features
+  * [Writing Features](https://github.com/Parabeac/Parabeac-Core/wiki/Writing-Features)
   * [Bug Triaging](https://github.com/Parabeac/Parabeac-Core/wiki/Bug-Triaging)
-  * Documentation
+  * [Documentation](https://github.com/Parabeac/Parabeac-Core/wiki/Documentation)
   * [Writing Testing](https://github.com/Parabeac/Parabeac-Core/wiki/Writing-Testing)
 * [Parabeac Nest](https://parabeac.com) - If you are a user of Parabeac Nest, we have a seperate [Feature Request Board](https://parabeac.canny.io) where you can contribute suggestions for Nest.
 * [Subscribe to Newsletter](http://eepurl.com/dnA7uX)
