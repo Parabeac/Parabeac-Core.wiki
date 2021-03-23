@@ -1,4 +1,4 @@
-Parabeac-Core's `Bug Triage` Project contains issues where each column represents a priority.
+If you want to contribute code, bug triaging is one of the ways to help improve Parabeac-Core. Rather than searching through GitHub Issues that you like, you could visit Parabeac-Core's [Bug Triage Project](https://github.com/Parabeac/Parabeac-Core/projects/15). Here you will see issues where each column represents a priority.
 
 # Priorities
 The following are priorities that can be assigned to an issue, from *highest* priority to *lowest* priority:
