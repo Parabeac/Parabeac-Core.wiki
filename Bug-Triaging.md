@@ -15,7 +15,6 @@ Bugs can be labeled with severity, which indicates the magnitude of how the bug 
   * `S1`: The defect affects major functionality or data. It does not crash Parabeac-Core and has a workaround.
   * `S2`: The defect affects minor functionality or non-critical data. It has an easy workaround.
   * `S3`: The defect does not affect functionality or data. It does not even need a workaround.
-  * `S4`: The defect does not affect functionality or data. It does not need a workaround. 
 
 # Adding a bug
 1. To get started, first create an issue using the `Bug Report` Template.
