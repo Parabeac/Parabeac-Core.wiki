@@ -25,4 +25,4 @@ If you're still interested in helping Parabeac-Core, here's a panaoramic of our 
 * [Subscribe to Newsletter](http://eepurl.com/dnA7uX)
 * [Content Creation + Collaboration](https://github.com/Parabeac/Parabeac-Core/wiki/Content-Creation-Collaboration)
    * [Case Studies](https://github.com/Parabeac/Parabeac-Core/wiki/Case-Studies)
-* DEV SWAG!
+* [DEV SWAG!](https://github.com/Parabeac/Parabeac-Core/wiki/Dev-Swag)
