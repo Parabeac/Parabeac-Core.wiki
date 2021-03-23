@@ -9,7 +9,7 @@ If you're still interested in helping Parabeac-Core, here's a panaoramic of our 
 <Image of Panoramic>
 
 * [Filing Issues & Feature Requests](https://github.com/Parabeac/Parabeac-Core/wiki/Filing-Issues)
-* [Community](https://github.com/Parabeac/Parabeac-Core/wiki/Community.md)
+* [Community](https://github.com/Parabeac/Parabeac-Core/wiki/Community)
   * [Discord](https://discord.com/invite/qUrghes)
   * [Twitter](https://twitter.com/Parabeac)
   * [Github](https://github.com/Parabeac/Parabeac-Core)
