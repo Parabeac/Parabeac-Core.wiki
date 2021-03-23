@@ -1,6 +1,6 @@
 ## What to do when you need a test to be implemented
 
-Filling an issue with as many details (screenshots, description, examples, etc.) as posible, so whoever decides to go for the implementation knows exactly why you needed it. When filing an issue please make sure to have the most up to date version of the stable branch of Parabeac-Core installed.
+Filling an issue with as many details (screenshots, description, examples, etc.) as possible, so whoever decides to go for the implementation knows exactly why you needed it. When filing an issue please make sure to have the most up to date version of the stable branch of Parabeac-Core installed.
 
 ## Process
 
