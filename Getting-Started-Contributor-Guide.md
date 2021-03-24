@@ -14,7 +14,7 @@ If you're still interested in helping Parabeac-Core, here's a panaoramic of our 
   * [Twitter](https://twitter.com/Parabeac)
   * [Github](https://github.com/Parabeac/Parabeac-Core)
   * [Newsletter](http://eepurl.com/dnA7uX)
-* [Subscribe to the Community Calendar](https://calendar.google.com/calendar/u/0?cid=Y19rNWh0NmFsczE2NHVma3AxcDFlNzVoNWpzOEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
+* [Community Calendar](https://calendar.google.com/calendar/u/0?cid=Y19rNWh0NmFsczE2NHVma3AxcDFlNzVoNWpzOEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 * [Host / Attend Events](https://github.com/Parabeac/Parabeac-Core/wiki/Host-Attend-Events)
 * [Contributing Code + Documentation](https://github.com/Parabeac/Parabeac-Core/wiki/Contributing-Code.md)
   * [Writing Features](https://github.com/Parabeac/Parabeac-Core/wiki/Writing-Features)
