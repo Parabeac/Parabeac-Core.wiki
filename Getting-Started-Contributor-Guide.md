@@ -22,7 +22,6 @@ If you're still interested in helping Parabeac-Core, here's a panaoramic of our 
   * [Documentation](https://github.com/Parabeac/Parabeac-Core/wiki/Documentation)
   * [Writing Testing](https://github.com/Parabeac/Parabeac-Core/wiki/Writing-Testing)
 * [Parabeac Nest](https://parabeac.com) - If you are a user of Parabeac Nest, we have a seperate [Feature Request Board](https://parabeac.canny.io) where you can contribute suggestions for Nest.
-* [Subscribe to Newsletter](http://eepurl.com/dnA7uX)
 * [Content Creation + Collaboration](https://github.com/Parabeac/Parabeac-Core/wiki/Content-Creation-Collaboration)
    * [Case Studies](https://github.com/Parabeac/Parabeac-Core/wiki/Case-Studies)
 * [DEV SWAG!](https://github.com/Parabeac/Parabeac-Core/wiki/Dev-Swag)
