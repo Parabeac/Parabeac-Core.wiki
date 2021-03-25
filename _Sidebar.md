@@ -1,5 +1,5 @@
 ![](https://kindling-sketch.s3.amazonaws.com/kindling-sketch/logo_bird_bbg.png)
-# Parabeac-core Wiki
+# Parabeac-Core Wiki
 ***
 
 This wiki is designed for individuals interested in contributing to Parabeac-Core.
